@@ -1,0 +1,16 @@
+node_modules
+server/node_modules
+client/node_modules
+server/dist
+client/dist
+server/data
+*.db
+*.db-shm
+*.db-wal
+.git
+.claude
+*.md
+tests
+vitest.config.ts
+fii-flows.jsx
+FII_Flow_Summary_*

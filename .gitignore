@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.db
+*.db-shm
+*.db-wal
+.env
+.DS_Store
+.claude/
+FII_Flow_Summary_*
+fii-flows.jsx
+BUILD_PROMPT.md
+EXTEND_VARUN_MALHOTRA.md

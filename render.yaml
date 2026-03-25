@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: fii-flow-tracker
+    runtime: docker
+    plan: free
+    region: singapore
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SERVER_PORT
+        value: "8080"
+      - key: DB_PATH
+        value: /tmp/fii_flows.db
+      - key: SEED_DIR
+        value: /app/server/seed
+      - key: CLIENT_DIR
+        value: /app/client/dist
